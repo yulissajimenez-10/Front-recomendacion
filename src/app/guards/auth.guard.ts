@@ -1,11 +1,11 @@
 import { UsuarioService } from 'src/app/servicios/usuario.service';
 import { Injectable } from '@angular/core';
-import { CanActivate, Router } from '@angular/router';
+import { Router } from '@angular/router';
 
 @Injectable({
   providedIn: 'root'
 })
-export class AuthGuard implements CanActivate {
+export class AuthGuard  {
 
   
   constructor(private auth: UsuarioService, private router: Router) {}
