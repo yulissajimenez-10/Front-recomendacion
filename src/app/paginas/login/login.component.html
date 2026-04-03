@@ -1,0 +1,72 @@
+<p-toast></p-toast>
+
+<div class="container-fluid login-container d-flex justify-content-center align-items-center">
+
+  <div class="row w-100 justify-content-center">
+    
+    <div class="col-12 col-sm-10 col-md-6 col-lg-4">
+      
+      <div class="login-card shadow">
+
+        <h2 class="text-center mb-4">Iniciar Sesión</h2>
+
+        <form [formGroup]="form" >
+
+          <!-- Correo -->
+          <div class="mb-3">
+            <span class="p-input-icon-left w-100">
+              <i class="pi pi-envelope"></i>
+              <input 
+                pInputText 
+                formControlName="correo" 
+                placeholder="Correo"
+                autocomplete="off"
+                class="w-100"
+              />
+            </span>
+          </div>
+
+          <!-- Password -->
+          <div class="mb-3">
+            <span class="p-input-icon-left w-100">
+              <i class="pi pi-lock"></i>
+              <input 
+                type="password"
+                pInputText 
+                formControlName="contrasena" 
+                placeholder="Contraseña"
+                autocomplete="off"
+                class="w-100"                
+              />
+            </span>
+          </div>
+
+          <!-- Botón -->
+          <div class="d-grid mt-4">
+            <button 
+              pButton 
+              label="Iniciar sesión"
+              icon="pi pi-sign-in"
+              class="p-button-rounded"
+              (click)="login()">
+            </button>
+          </div>
+
+        </form>
+
+        <!-- Links -->
+        <div class="text-center mt-3">
+          <a href="#">¿Olvidó la contraseña?</a>
+        </div>
+
+        <div class="text-center mt-2">
+          ¿No tienes una cuenta? 
+          <a [routerLink]="['/registro']">Crear una cuenta</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

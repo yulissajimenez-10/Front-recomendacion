@@ -1,1 +1,88 @@
 /* You can add global styles to this file, and also import other style files */
+.login-container {
+  height: 100vh;
+  background: linear-gradient(135deg, #4c1d95, #6d28d9);
+}
+
+.login-card {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Inputs más bonitos */
+.p-inputtext {
+  border-radius: 10px;
+  padding-left: 2.5rem;
+}
+
+/* Iconos alineados */
+.p-input-icon-left > i {
+  left: 0.75rem;
+  color: #6b7280;
+}
+
+/* Botón */
+.p-button {
+  height: 45px;
+  font-weight: 600;
+}
+
+
+
+.menu-item {
+  background: white;
+  border-bottom: 1px solid white;
+  padding: 10px;
+  margin: 0px;
+  
+}
+
+
+.menu-item:hover {
+  background: #4c1d95;
+  
+ 
+}
+
+.menu-item a {
+  text-decoration: none; /* ❌ quita la línea */
+  color: inherit; /* mantiene el color que tú definas */
+}
+
+.menu-item:hover span {
+  color: white;
+  
+ 
+}
+
+/* ACTIVO (AZUL COMO TU IMAGEN) */
+.menu-item.active {
+  background: white;
+  padding: 20px;
+}
+
+.menu-item.active a {
+  color: black;
+}
+
+
+
+/* ICONOS */
+.menu-item i {
+  font-size: 1.1rem;
+  margin: 5px;
+}
+
+/* CONTENIDO BLANCO */
+.main {
+  background: #4c1d95;
+  min-height: 100vh;
+}
+
+/* TOPBAR */
+.topbar {
+  background: white;
+  border-bottom: 1px solid white;
+}
